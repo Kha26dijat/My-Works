@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="Landing.css">
+</head>
+<body>
+    <nav>
+        <a href="Home.html">🏠Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Dishes - Savoria</title>
+<meta name="description" content="Explore authentic local dishes at Savoria. Traditional recipes made with love and the finest ingredients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Home.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="container">
+        <a href="Home.html" class="logo">Sav<span>oria</span></a>
+        <ul class="nav-menu">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="local-dishes.html" class="active">Local Dishes</a></li>
+        <li><a href="continental-dishes.html">Continental</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+      </ul>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Local <span>Dishes</span></h1>
+      <p class="breadcrumb">
+        <a href="Home.html">Home</a> / <span>Local Dishes</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Category Filters & Food Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="category-filters">
+        <span class="category-pill active">All Local</span>
+        <span class="category-pill">Rice Dishes</span>
+        <span class="category-pill">Soups & Swallows</span>
+        <span class="category-pill">Grilled & Roasted</span>
+        <span class="category-pill">Snacks</span>
+      </div>
+      <div class="food-grid">
+        <!-- Jollof Rice -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/jollof.jpeg" alt="Nigerian Jollof Rice">
+            <span class="food-card-badge">Bestseller</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Rice Dishes</span>
+            <h3 class="food-card-title">Nigerian Jollof Rice</h3>
+            <p class="food-card-description">Aromatic long-grain rice cooked in rich tomato and pepper sauce, served with perfectly grilled peppered chicken and fried plantains. A true West African classic.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$30.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Fried Rice -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/fried.jpeg" alt="Nigerian Fried Rice">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Rice Dishes</span>
+            <h3 class="food-card-title">Nigerian Fried Rice</h3>
+            <p class="food-card-description">Colorful stir-fried rice with mixed vegetables, and chicken, seasoned with authentic spices and garnished with spring onions.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$30.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Egusi Soup -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/egusi.jpeg" alt="Egusi Soup">
+            <span class="food-card-badge">Popular</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Soups & Swallows</span>
+            <h3 class="food-card-title">Egusi Soup with Pounded Yam</h3>
+            <p class="food-card-description">Traditional soup made with ground melon seeds, leafy vegetables, and assorted meats. Served with smooth, fluffy pounded yam.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$30.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pepper Soup -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/pepper-soup.jpeg" alt="Goat Pepper Soup">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Soups & Swallows</span>
+            <h3 class="food-card-title">Goat Meat Pepper Soup</h3>
+            <p class="food-card-description">Aromatic and spicy soup made with tender goat meat, infused with traditional herbs and spices. Perfect for any weather.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$36.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Banga Soup -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/banga.jpeg" alt="Banga Soup">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Soups & Swallows</span>
+            <h3 class="food-card-title">Banga Soup</h3>
+            <p class="food-card-description">Aromatic and spicy soup made with tender goat meat, infused with traditional herbs and spices. Perfect for any weather.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$25.98</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Boli -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/boli.jpeg" alt="Grilled fish with Roasted plantain">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Grilled & Roasted</span>
+            <h3 class="food-card-title">Grilled fish and Roasted plantain</h3>
+            <p class="food-card-description">Grilled peppered fish with roasted plantain and sauce with veggie salad at the side</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$26.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Suya -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/suya.jpg" alt="Suya Skewers">
+            <span class="food-card-badge">Chef's Pick</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Grilled & Roasted</span>
+            <h3 class="food-card-title">Suya Skewers</h3>
+            <p class="food-card-description">Thinly sliced beef marinated in yaji spice blend, grilled to perfection over open flames. Served with sliced onions and tomatoes.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$24.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Moimoi -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/moimoi.jpg" alt="Moimoi">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Snacks</span>
+            <h3 class="food-card-title">Moimoi</h3>
+            <p class="food-card-description">Steamed bean pudding made from black-eyed peas, enriched with eggs, fish, and vegetables. A nutritious and delicious delicacy.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$28.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Puff Puff -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/puff-puff.jpg" alt="Puff Puff">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Snacks</span>
+            <h3 class="food-card-title">Puff Puff</h3>
+            <p class="food-card-description">Golden, fluffy deep-fried dough balls with a hint of sweetness. Dusted with powdered sugar. A beloved Nigerian street snack.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$16.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Abacha -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/abacha.jpeg" alt="Abacha">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Soups & Swallows</span>
+            <h3 class="food-card-title">Abacha</h3>
+            <p class="food-card-description">Aromatic and spicy soup made with tender goat meat, infused with traditional herbs and spices. Perfect for any weather.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$26.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Nkwobi -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/nkwobi.jpeg" alt="Nkwobi">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Soups & Swallows</span>
+            <h3 class="food-card-title">Nkwobi</h3>
+            <p class="food-card-description">Goat leg sauce locally known as "Nkwobi". Peppered and garnished well with different spices and onions</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$34.90</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Jollof Spaghetti -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/jollof-rice.jpg" alt="Jollof Spaghetti">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Rice Dishes</span>
+            <h3 class="food-card-title">Jollof Spaghetti</h3>
+            <p class="food-card-description">Nigerian-style spaghetti cooked in rich tomato sauce with vegetables and your choice of protein. A fusion favorite.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$25.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Dishes Section -->
+  <section class="section latest-dishes">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our <span style="color: var(--color-primary);">Latest Dishes</span></h2>
+        <p>Fresh additions to our local menu, prepared with authentic recipes and seasonal ingredients.</p>
+      </div>
+      <div class="latest-grid">
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/suya.jpg" alt="Suya Skewers">
+          </div>
+          <div class="latest-card-content">
+            <h4>Suya Skewers</h4>
+            <p>Spicy grilled beef skewers</p>
+            <p class="price">$14.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="imgs/pepper-soup.jpeg" alt="Catfish Pepper Soup">
+          </div>
+          <div class="latest-card-content">
+            <h4>Catfish Pepper Soup</h4>
+            <p>Fresh catfish in spicy broth</p>
+            <p class="price">$18.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/moimoi.jpg" alt="Special Moimoi">
+          </div>
+          <div class="latest-card-content">
+            <h4>Seafood Moimoi</h4>
+            <p>Premium moimoi with shrimp</p>
+            <p class="price">$12.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="imgs/fried.jpeg" alt="Native Rice">
+          </div>
+          <div class="latest-card-content">
+            <h4>Native Fried Rice</h4>
+            <p>Rice with local palm oil</p>
+            <p class="price">$17.99</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Sav<span>oria</span></a>
+          <p>Experience the finest culinary creations from around the world. Where every meal is a celebration of flavor.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="local-dishes.html">Local Dishes</a></li>
+            <li><a href="continental-dishes.html">Continental</a></li>
+            <li><a href="drinks.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><a href="mailto:hello@savoria.com">hello@savoria.com</a></li>
+            <li><a href="#">123 Gourmet Street</a></li>
+            <li><a href="#">Lagos, Nigeria</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon - Fri: 10am - 10pm</li>
+            <li>Saturday: 11am - 11pm</li>
+            <li>Sunday: 12pm - 9pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-menu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

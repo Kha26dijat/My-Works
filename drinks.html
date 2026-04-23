@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drinks - Savoria</title>
+  <meta name="description" content="Refresh yourself with our curated selection of drinks at Savoria. From fresh juices to signature cocktails.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="Home.html" class="logo">Sav<span>oria</span></a>
+      <ul class="nav-menu">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="local-dishes.html">Local Dishes</a></li>
+        <li><a href="continental-dishes.html">Continental</a></li>
+        <li><a href="drinks.html" class="active">Drinks</a></li>
+      </ul>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Refreshing <span>Drinks</span></h1>
+      <p class="breadcrumb">
+        <a href="Home.html">Home</a> / <span>Drinks</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Category Filters & Drinks Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="category-filters">
+        <span class="category-pill active">All Drinks</span>
+        <span class="category-pill">Fresh Juices</span>
+        <span class="category-pill">Smoothies</span>
+        <span class="category-pill">Coffee & Tea</span>
+        <span class="category-pill">Cocktails</span>
+        <span class="category-pill">Wines</span>
+      </div>
+      <div class="food-grid">
+        <!-- Tropical Smoothie -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/smoothie.jpg" alt="Tropical Berry Smoothie">
+            <span class="food-card-badge">Bestseller</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Smoothies</span>
+            <h3 class="food-card-title">Tropical Berry Smoothie</h3>
+            <p class="food-card-description">Refreshing blend of mixed berries, banana, mango, and coconut milk. Topped with fresh berries and a hint of honey.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$8.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Fresh Orange Juice -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/fresh-juice.jpg" alt="Fresh Orange Juice">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Fresh Juices</span>
+            <h3 class="food-card-title">Fresh Orange Juice</h3>
+            <p class="food-card-description">Freshly squeezed oranges, bursting with vitamin C and natural sweetness. Served chilled with ice on request.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$6.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Signature Cocktail -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/cocktail.jpg" alt="Sunset Martini">
+            <span class="food-card-badge">Signature</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Cocktails</span>
+            <h3 class="food-card-title">Sunset Martini</h3>
+            <p class="food-card-description">Our signature cocktail featuring premium vodka, passion fruit, orange liqueur, and a splash of champagne. Garnished with citrus twist.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$12.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Latte Art Coffee -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/coffee.jpg" alt="Artisan Latte">
+            <span class="food-card-badge">Popular</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Coffee & Tea</span>
+            <h3 class="food-card-title">Artisan Latte</h3>
+            <p class="food-card-description">Double shot espresso with velvety steamed milk, finished with beautiful latte art. Available with oat, almond, or regular milk.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$5.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Red Wine -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/wine.jpg" alt="Premium Red Wine">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Wines</span>
+            <h3 class="food-card-title">Reserve Cabernet Sauvignon</h3>
+            <p class="food-card-description">Full-bodied red wine with notes of blackcurrant, cedar, and vanilla. Pairs perfectly with our steaks and grilled dishes.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$14.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chocolate Milkshake -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/milkshake.jpg" alt="Chocolate Milkshake">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Smoothies</span>
+            <h3 class="food-card-title">Belgian Chocolate Shake</h3>
+            <p class="food-card-description">Creamy milkshake made with Belgian chocolate ice cream, topped with whipped cream, chocolate drizzle, and a cherry.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$7.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Green Detox Juice -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/fresh-juice.jpg" alt="Green Detox Juice">
+            <span class="food-card-badge">Healthy</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Fresh Juices</span>
+            <h3 class="food-card-title">Green Detox Juice</h3>
+            <p class="food-card-description">Nutrient-packed blend of spinach, kale, cucumber, green apple, ginger, and lemon. A refreshing health boost.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$9.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mojito -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/cocktail.jpg" alt="Classic Mojito">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Cocktails</span>
+            <h3 class="food-card-title">Classic Mojito</h3>
+            <p class="food-card-description">Cuban classic with white rum, fresh mint leaves, lime juice, sugar, and soda water. Refreshingly crisp and vibrant.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$11.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Drinks Section -->
+  <section class="section latest-dishes">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our <span style="color: var(--color-primary);">Latest Drinks</span></h2>
+        <p>New additions to our beverage menu, featuring seasonal fruits and innovative recipes.</p>
+      </div>
+      <div class="latest-grid">
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/smoothie.jpg" alt="Acai Bowl Smoothie">
+          </div>
+          <div class="latest-card-content">
+            <h4>Acai Power Bowl</h4>
+            <p>Superfood smoothie bowl</p>
+            <p class="price">$11.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/cocktail.jpg" alt="Espresso Martini">
+          </div>
+          <div class="latest-card-content">
+            <h4>Espresso Martini</h4>
+            <p>Coffee meets cocktail</p>
+            <p class="price">$13.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/coffee.jpg" alt="Iced Matcha">
+          </div>
+          <div class="latest-card-content">
+            <h4>Iced Matcha Latte</h4>
+            <p>Premium Japanese matcha</p>
+            <p class="price">$7.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/fresh-juice.jpg" alt="Watermelon Mint">
+          </div>
+          <div class="latest-card-content">
+            <h4>Watermelon Mint</h4>
+            <p>Summer refresher</p>
+            <p class="price">$6.99</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Sav<span>oria</span></a>
+          <p>Experience the finest culinary creations from around the world. Where every meal is a celebration of flavor.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="local-dishes.html">Local Dishes</a></li>
+            <li><a href="continental-dishes.html">Continental</a></li>
+            <li><a href="drinks.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><a href="mailto:hello@savoria.com">hello@savoria.com</a></li>
+            <li><a href="#">123 Gourmet Street</a></li>
+            <li><a href="#">Lagos, Nigeria</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon - Fri: 10am - 10pm</li>
+            <li>Saturday: 11am - 11pm</li>
+            <li>Sunday: 12pm - 9pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-menu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

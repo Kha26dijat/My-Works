@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Continental Dishes - Savoria</title>
+  <meta name="description" content="Explore our continental menu at Savoria. Fine dining cuisines from around the world, crafted with excellence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="Home.html" class="logo">Sav<span>oria</span></a>
+      <ul class="nav-menu">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="local-dishes.html">Local Dishes</a></li>
+        <li><a href="continental-dishes.html" class="active">Continental</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+      </ul>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Continental <span>Dishes</span></h1>
+      <p class="breadcrumb">
+        <a href="Home.html">Home</a> / <span>Continental Dishes</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- CANAPES SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Canap&eacute;s</h2>
+        <p>Start your culinary journey with our exquisite appetizers and starters.</p>
+      </div>
+      <div class="category-filters">
+        <span class="category-pill active">All Canap&eacute;s</span>
+        <span class="category-pill">Seafood</span>
+        <span class="category-pill">Poultry</span>
+        <span class="category-pill">Specialty</span>
+      </div>
+      <div class="food-grid">
+        <!-- Chilli Garlic Prawns -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/chilli-garlic-prawns.jpg" alt="Chilli Garlic Prawns on Avocado Salsa">
+            <span class="food-card-badge">Chef&apos;s Pick</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Seafood</span>
+            <h3 class="food-card-title">Chilli Garlic Prawns</h3>
+            <p class="food-card-description">Succulent prawns saut&eacute;ed in aromatic chilli garlic butter, served on a bed of fresh avocado salsa with citrus notes.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$18.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spicy Green Peppercorn Calamari -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/calamari.jpg" alt="Spicy Green Peppercorn Calamari">
+            <span class="food-card-badge">Popular</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Seafood</span>
+            <h3 class="food-card-title">Spicy Green Peppercorn Calamari</h3>
+            <p class="food-card-description">Crispy fried calamari rings tossed with spicy green peppercorns. Served with our signature aioli dipping sauce.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$16.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Jerk Fish with Mango Salsa -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/jerk-fish.jpg" alt="Jerk Fish with Mango Salsa">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Seafood</span>
+            <h3 class="food-card-title">Jerk Fish with Mango Salsa</h3>
+            <p class="food-card-description">Caribbean-spiced grilled fish fillet topped with fresh mango salsa. A perfect blend of heat and tropical sweetness.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$19.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chicken Bites -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/chicken-bites.jpg" alt="Chicken Bites with Scotch Bonnet Sauce">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Poultry</span>
+            <h3 class="food-card-title">Chicken Bites</h3>
+            <p class="food-card-description">Crispy chicken bites served with scotch bonnet and caramelised onion sauce. Bold flavors with a sweet-spicy finish.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$14.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Duck Spring Rolls -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/duck-spring-rolls.jpg" alt="Duck Spring Rolls">
+            <span class="food-card-badge">New</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Specialty</span>
+            <h3 class="food-card-title">Duck Spring Rolls</h3>
+            <p class="food-card-description">Crispy golden spring rolls filled with aromatic shredded duck. Served with hoisin dipping sauce.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$17.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Oxtail Croquettes -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/oxtail-croquettes.jpg" alt="Oxtail Croquettes">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Specialty</span>
+            <h3 class="food-card-title">Oxtail Croquettes</h3>
+            <p class="food-card-description">Slow-braised oxtail encased in a crispy breadcrumb coating. Rich, tender, and utterly delicious with garlic aioli.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$19.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAINS SECTION -->
+  <section class="section" style="background: rgba(201, 162, 39, 0.03);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Main <span style="color: var(--color-primary);">Courses</span></h2>
+        <p>Hearty, satisfying main dishes prepared with premium ingredients and expert technique.</p>
+      </div>
+      <div class="category-filters">
+        <span class="category-pill active">All Mains</span>
+        <span class="category-pill">Steaks & Grills</span>
+        <span class="category-pill">Seafood</span>
+        <span class="category-pill">Poultry</span>
+        <span class="category-pill">Asian Fusion</span>
+      </div>
+      <div class="food-grid">
+        <!-- Pan Seared Steak -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/pan-seared-steak.jpg" alt="Pan Seared Steak in Garlic Butter">
+            <span class="food-card-badge">Chef&apos;s Pick</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Steaks & Grills</span>
+            <h3 class="food-card-title">Pan Seared Steak in Garlic Butter</h3>
+            <p class="food-card-description">Premium steak seared to perfection in garlic butter. Served with saut&eacute;ed herb &amp; garlic potatoes and root vegetables.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$38.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pan Seared Fish Fillet -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/fish-fillet.jpg" alt="Pan Seared Fish Fillet">
+            <span class="food-card-badge">Popular</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Seafood</span>
+            <h3 class="food-card-title">Pan Seared Fish Fillet</h3>
+            <p class="food-card-description">Delicate fish fillet in basil &amp; sweet chilli sauce, served with croquette potatoes, broccoli &amp; glazed carrots.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$32.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Creamy Garlic Chicken Breast -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/garlic-chicken.jpg" alt="Creamy Garlic Chicken Breast">
+            <span class="food-card-badge">Bestseller</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Poultry</span>
+            <h3 class="food-card-title">Creamy Garlic Chicken Breast</h3>
+            <p class="food-card-description">Tender chicken breast in rich creamy garlic sauce. Served with vegetable fried rice or creamy mashed potatoes &amp; steamed vegetables.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$28.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Peppered Snails & Prawn Sauce -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/peppered-snails.jpg" alt="Peppered Snails & Prawn Sauce">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Specialty</span>
+            <h3 class="food-card-title">Peppered Snails &amp; Prawn Sauce</h3>
+            <p class="food-card-description">Tender peppered snails in rich prawn sauce. Served with steamed white rice and crispy plantain strips.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$35.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Special Fried Rice & Singapore Noodles -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/singapore-noodles.jpg" alt="Special Fried Rice & Singapore Noodles">
+            <span class="food-card-badge">New</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Asian Fusion</span>
+            <h3 class="food-card-title">Special Fried Rice &amp; Singapore Noodles</h3>
+            <p class="food-card-description">Served in trio sauces with sweet beef in oyster sauce, Thai chicken basil, and prawns in chilli sauce.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$34.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pan-Seared Salmon -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/salmon.jpg" alt="Pan-Seared Salmon">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Seafood</span>
+            <h3 class="food-card-title">Pan-Seared Atlantic Salmon</h3>
+            <p class="food-card-description">Atlantic salmon with crispy skin, lemon butter caper sauce. Served with grilled asparagus and wild rice.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$32.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESSERTS SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Desserts</h2>
+        <p>Sweet indulgences to complete your dining experience. Handcrafted with love.</p>
+      </div>
+      <div class="category-filters">
+        <span class="category-pill active">All Desserts</span>
+        <span class="category-pill">Cakes</span>
+        <span class="category-pill">Puddings</span>
+        <span class="category-pill">Classic</span>
+      </div>
+      <div class="food-grid">
+        <!-- Basque Cheesecake -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/basque-cheesecake.jpg" alt="Basque Cheesecake">
+            <span class="food-card-badge">Chef&apos;s Pick</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Cakes</span>
+            <h3 class="food-card-title">Basque Cheesecake</h3>
+            <p class="food-card-description">Creamy burnt Basque cheesecake served with lemon crumble &amp; berry compote. A perfect balance of sweet and tangy.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$12.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bread & Butter Pudding -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/bread-butter-pudding.jpg" alt="Bread & Butter Pudding">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Puddings</span>
+            <h3 class="food-card-title">Bread &amp; Butter Pudding</h3>
+            <p class="food-card-description">Warm classic bread &amp; butter pudding served with vanilla ice cream or white chocolate mousse.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$10.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sticky Toffee Pudding -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/sticky-toffee.jpg" alt="Sticky Toffee Pudding">
+            <span class="food-card-badge">Bestseller</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Puddings</span>
+            <h3 class="food-card-title">Sticky Toffee Pudding</h3>
+            <p class="food-card-description">Rich, moist sponge cake drenched in warm toffee sauce. Served with ice cream or white chocolate mousse.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$11.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apple Crumble -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/apple-crumble.jpg" alt="Apple Crumble">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Classic</span>
+            <h3 class="food-card-title">Apple Crumble</h3>
+            <p class="food-card-description">Warm spiced apple crumble with buttery oat topping. Served with vanilla ice cream, custard, or white chocolate mousse.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$10.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cr&egrave;me Br&ucirc;l&eacute;e -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/creme-brulee.jpg" alt="Cr&egrave;me Br&ucirc;l&eacute;e">
+            <span class="food-card-badge">Popular</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Classic</span>
+            <h3 class="food-card-title">Cr&egrave;me Br&ucirc;l&eacute;e</h3>
+            <p class="food-card-description">Classic French dessert with rich vanilla custard and a perfectly caramelized sugar crust. Crack into perfection.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$11.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFTER BITES SECTION -->
+  <section class="section" style="background: rgba(201, 162, 39, 0.03);">
+    <div class="container">
+      <div class="section-header">
+        <h2>After <span style="color: var(--color-primary);">Bites</span></h2>
+        <p>Light bites and shareable treats to end your evening on a delicious note.</p>
+      </div>
+      <div class="food-grid">
+        <!-- Small Chops -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/small-chops.jpg" alt="Small Chops Platter">
+            <span class="food-card-badge">Party Favorite</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Shareable</span>
+            <h3 class="food-card-title">Small Chops Platter</h3>
+            <p class="food-card-description">Vegetable spring roll, beef samosa, puff puff, mosa, BBQ chicken, peppered gizzard, and parsley buttered corn. Perfect for sharing!</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$24.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pizza Slices -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/pizza-slices.jpg" alt="Assorted Pizza Slices">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Shareable</span>
+            <h3 class="food-card-title">Assorted Pizza Slices</h3>
+            <p class="food-card-description">Selection of our freshly baked pizza slices. Choose from pepperoni, margherita, or vegetable toppings.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$8.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Dishes Section -->
+  <section class="section latest-dishes">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our <span style="color: var(--color-primary);">Latest Dishes</span></h2>
+        <p>New additions to our continental menu, featuring seasonal ingredients and innovative techniques.</p>
+      </div>
+      <div class="latest-grid">
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/duck-spring-rolls.jpg" alt="Duck Spring Rolls">
+          </div>
+          <div class="latest-card-content">
+            <h4>Duck Spring Rolls</h4>
+            <p>Crispy with hoisin sauce</p>
+            <p class="price">$17.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/singapore-noodles.jpg" alt="Singapore Noodles Trio">
+          </div>
+          <div class="latest-card-content">
+            <h4>Singapore Noodles Trio</h4>
+            <p>With three signature sauces</p>
+            <p class="price">$34.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/basque-cheesecake.jpg" alt="Basque Cheesecake">
+          </div>
+          <div class="latest-card-content">
+            <h4>Basque Cheesecake</h4>
+            <p>With lemon crumble</p>
+            <p class="price">$12.99</p>
+          </div>
+        </a>
+        <a href="#" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/oxtail-croquettes.jpg" alt="Oxtail Croquettes">
+          </div>
+          <div class="latest-card-content">
+            <h4>Oxtail Croquettes</h4>
+            <p>Slow-braised perfection</p>
+            <p class="price">$19.99</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Sav<span>oria</span></a>
+          <p>Experience the finest culinary creations from around the world. Where every meal is a celebration of flavor.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="local-dishes.html">Local Dishes</a></li>
+            <li><a href="continental-dishes.html">Continental</a></li>
+            <li><a href="drinks.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><a href="mailto:hello@savoria.com">hello@savoria.com</a></li>
+            <li><a href="#">123 Flavour Street</a></li>
+            <li><a href="#">Lagos, Nigeria</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon - Fri: 10am - 10pm</li>
+            <li>Saturday: 11am - 11pm</li>
+            <li>Sunday: 12pm - 9pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-menu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

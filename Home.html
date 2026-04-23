@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savoria - Exquisite Culinary Experiences</title>
+<meta name="description" content="Discover a world of flavors at Savoria. From local delicacies to continental cuisine and refreshing drinks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Home.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="container">
+        <a href="Home.html" class="logo">Sav<span>oria</span></a>
+        <ul class="nav-menu">
+            <li><a href="Home.html" class="active">Home</a></li>
+            <li><a href="local-dishes.html">Local Dishes</a></li>
+            <li><a href="continental-dishes.html">Continental</a></li>
+            <li><a href="drinks.html">Drinks</a></li>
+        </ul>
+    <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-background">
+        <img src="images/hero-food.jpg" alt="Delicious gourmet dishes">
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+        <h1>Experience the Art of <span>Fine Dining</span></h1>
+        <p>Embark on a culinary journey through exquisite flavors, where every dish tells a story of passion, tradition, and innovation.</p>
+        <a href="local-dishes.html" class="btn btn-primary">Explore Our Menu</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="section features">
+    <div class="container">
+        <div class="section-header">
+        <h2>Why Choose <span style="color: var(--color-primary);">Savoria</span></h2>
+        <p>We bring together the finest ingredients, skilled chefs, and warm hospitality to create unforgettable dining experiences.</p>
+    </div>
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon">🍳</div>
+            <h3>Fresh Ingredients</h3>
+            <p>We source only the freshest, locally-grown ingredients to ensure quality in every bite.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">👨‍🍳</div>
+            <h3>Expert Chefs</h3>
+            <p>Our world-class chefs bring decades of culinary expertise to craft each dish with precision.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🌍</div>
+            <h3>Global Flavors</h3>
+            <p>Experience cuisines from around the world, from local favorites to continental delights.</p>
+        </div>
+        <!-- <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Fast Delivery</h3>
+            <p>Hot, fresh meals delivered to your doorstep within 30 minutes, guaranteed.</p>
+        </div> -->
+    </div>
+    </div>
+</section>
+
+<!-- Popular Dishes Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+        <h2>Our <span style="color: var(--color-primary);">Popular Dishes</span></h2>
+        <p>Discover the favorites that keep our guests coming back for more.</p>
+    </div>
+    <div class="category-filters">
+        <span class="category-pill active">All</span>
+        <span class="category-pill">Local</span>
+        <span class="category-pill">Continental</span>
+        <span class="category-pill">Drinks</span>
+    </div>
+    <div class="food-grid">
+        <!-- Jollof Rice -->
+        <article class="food-card">
+        <div class="food-card-image">
+            <img src="imgs/jollof.jpeg" alt="Nigerian Jollof Rice">
+            <span class="food-card-badge">Popular</span>
+        </div>
+        <div class="food-card-content">
+            <span class="food-card-category">Local Dish</span>
+            <h3 class="food-card-title">Nigerian Jollof Rice</h3>
+            <p class="food-card-description">Aromatic rice cooked in rich tomato sauce with grilled chicken, a West African classic that delights every palate.</p>
+            <div class="food-card-footer">
+                <span class="food-card-price">$18.99</span>
+                <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+        </div>
+        </article>
+
+        <!-- Steak -->
+        <article class="food-card">
+        <div class="food-card-image">
+            <img src="images/steak.jpg" alt="Grilled Ribeye Steak">
+            <span class="food-card-badge">Chef's Pick</span>
+        </div>
+        <div class="food-card-content">
+            <span class="food-card-category">Continental</span>
+            <h3 class="food-card-title">Grilled Ribeye Steak</h3>
+            <p class="food-card-description">Premium cut ribeye, perfectly seared with rosemary butter, served with roasted vegetables and mashed potatoes.</p>
+            <div class="food-card-footer">
+                <span class="food-card-price">$34.99</span>
+                <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+        </div>
+        </article>
+
+        <!-- Pasta -->
+        <article class="food-card">
+        <div class="food-card-image">
+            <img src="images/pasta.jpg" alt="Pasta Carbonara">
+        </div>
+        <div class="food-card-content">
+            <span class="food-card-category">Continental</span>
+            <h3 class="food-card-title">Pasta Carbonara</h3>
+            <p class="food-card-description">Creamy Italian pasta with crispy bacon, parmesan cheese, and a silky egg-based sauce.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$22.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Egusi Soup -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="imgs/egusi.jpeg" alt="Egusi Soup">
+            <span class="food-card-badge">Bestseller</span>
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Local Dish</span>
+            <h3 class="food-card-title">Egusi Soup with Pounded Yam</h3>
+            <p class="food-card-description">Traditional Nigerian soup made with ground melon seeds, leafy vegetables, and assorted meats.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$24.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sushi -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/sushi.jpg" alt="Sushi Platter">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Continental</span>
+            <h3 class="food-card-title">Premium Sushi Platter</h3>
+            <p class="food-card-description">Assorted fresh sushi including salmon, tuna, and shrimp nigiri with maki rolls.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$42.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Smoothie -->
+        <article class="food-card">
+          <div class="food-card-image">
+            <img src="images/smoothie.jpg" alt="Tropical Smoothie">
+          </div>
+          <div class="food-card-content">
+            <span class="food-card-category">Drinks</span>
+            <h3 class="food-card-title">Tropical Berry Smoothie</h3>
+            <p class="food-card-description">Refreshing blend of mixed berries, banana, and tropical fruits with a hint of honey.</p>
+            <div class="food-card-footer">
+              <span class="food-card-price">$8.99</span>
+              <a href="#" class="food-card-btn">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Dishes Section -->
+  <section class="section latest-dishes">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our <span style="color: var(--color-primary);">Latest Dishes</span></h2>
+        <p>Fresh additions to our menu, crafted with seasonal ingredients and creative flair.</p>
+      </div>
+      <div class="latest-grid">
+        <a href="local-dishes.html" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/suya.jpg" alt="Suya Skewers">
+          </div>
+          <div class="latest-card-content">
+            <h4>Suya Skewers</h4>
+            <p>Spicy grilled beef skewers</p>
+            <p class="price">$14.99</p>
+          </div>
+        </a>
+        <a href="continental-dishes.html" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/salmon.jpg" alt="Pan-Seared Salmon">
+          </div>
+          <div class="latest-card-content">
+            <h4>Pan-Seared Salmon</h4>
+            <p>With lemon butter sauce</p>
+            <p class="price">$28.99</p>
+          </div>
+        </a>
+        <a href="drinks.html" class="latest-card">
+          <div class="latest-card-image">
+            <img src="images/cocktail.jpg" alt="Signature Cocktail">
+          </div>
+          <div class="latest-card-content">
+            <h4>Sunset Martini</h4>
+            <p>Our signature cocktail</p>
+            <p class="price">$12.99</p>
+          </div>
+        </a>
+        <a href="local-dishes.html" class="latest-card">
+          <div class="latest-card-image">
+            <img src="imgs/pepper-soup.jpeg" alt="Pepper Soup">
+          </div>
+          <div class="latest-card-content">
+            <h4>Goat Pepper Soup</h4>
+            <p>Aromatic spicy soup</p>
+            <p class="price">$16.99</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Sav<span>oria</span></a>
+          <p>Experience the finest culinary creations from around the world. Where every meal is a celebration of flavor.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="local-dishes.html">Local Dishes</a></li>
+            <li><a href="continental-dishes.html">Continental</a></li>
+            <li><a href="drinks.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <ul>
+              <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                <li><a href="mailto:hello@savoria.com">hello@savoria.com</a></li>
+                <li><a href="#">123 Gourmet Street</a></li>
+                <li><a href="#">Lagos, Nigeria</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h4>Hours</h4>
+            <ul>
+                <li>Mon - Fri: 10am - 10pm</li>
+                <li>Saturday: 11am - 11pm</li>
+                <li>Sunday: 12pm - 9pm</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Savoria. All rights reserved.</p>
+    </div>
+    </div>
+</footer>
+
+    <script>
+    function toggleMenu() {
+        document.querySelector('.nav-menu').classList.toggle('active');
+    }
+    </script>
+</body>
+</html>
